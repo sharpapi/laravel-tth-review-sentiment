@@ -37,6 +37,11 @@ class TthReviewSentimentService extends SharpApiClient
                 'sharpapi-tth-review-sentiment.api_job_status_polling_wait',
                 180)
         );
+        $this->setUseCustomInterval(
+            (bool) config(
+                'sharpapi-tth-review-sentiment.api_job_status_use_polling_interval',
+                false)
+        );
         $this->setUserAgent('SharpAPILaravelTthReviewSentiment/1.0.0');
     }
 
@@ -44,7 +49,7 @@ class TthReviewSentimentService extends SharpApiClient
      * Parses the Travel/Hospitality product review and provides its sentiment (POSITIVE/NEGATIVE/NEUTRAL)
      * with a score between 0-100%. Great for sentiment report processing for any online store.
      *
-     * @param string $text The review text to analyze
+     * @param  string  $text  The review text to analyze
      * @return string The sentiment analysis result or an error message
      *
      * @throws GuzzleException
