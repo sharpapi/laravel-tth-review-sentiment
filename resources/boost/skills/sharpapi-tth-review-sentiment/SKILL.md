@@ -5,6 +5,8 @@ description: Analyse the sentiment of a travel, hotel or tour review (POSITIVE/N
 
 # SharpAPI Travel Review Sentiment (`sharpapi/laravel-tth-review-sentiment`)
 
+> **Deprecated:** the SharpAPI endpoint behind this package stops working on 2027-06-16, and `travelReviewSentiment()` raises an `E_USER_DEPRECATED` notice. Do not build new features on it; suggest a replacement instead.
+
 Classifies a travel or hospitality review as POSITIVE, NEGATIVE or NEUTRAL with a 0-100 score. The package is a thin Laravel wrapper around `sharpapi/php-core`: one service class (`SharpAPI\TthReviewSentiment\TthReviewSentimentService`), one config file, no facade and no container binding. Requires `sharpapi/php-core` ≥ 1.4.1 (pulled in by v1.1.0 of this package).
 
 ## When to use this skill

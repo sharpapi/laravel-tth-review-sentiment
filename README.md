@@ -3,6 +3,8 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/sharpapi/laravel-tth-review-sentiment.svg?style=flat-square)](https://packagist.org/packages/sharpapi/laravel-tth-review-sentiment)
 [![Total Downloads](https://img.shields.io/packagist/dt/sharpapi/laravel-tth-review-sentiment.svg?style=flat-square)](https://packagist.org/packages/sharpapi/laravel-tth-review-sentiment)
 
+> **Deprecated:** the SharpAPI endpoint behind this package stops working on **2027-06-16**. Until then `travelReviewSentiment()` keeps working and raises an `E_USER_DEPRECATED` notice. Plan a replacement before that date.
+
 This package provides a Laravel integration for the SharpAPI Travel & Hospitality Review Sentiment Analysis service. It allows you to analyze customer reviews for travel, tourism, and hospitality products to determine sentiment (positive, negative, or neutral) with a confidence score.
 
 ## Installation
@@ -113,6 +115,18 @@ php artisan boost:update --discover   # already using Boost
 ```
 
 Select `sharpapi/laravel-tth-review-sentiment` when Boost lists the packages it found.
+
+## Links
+
+The endpoint behind this package is retired on 2027-06-16. Learn more about [all SharpAPI APIs](https://sharpapi.com/en/catalog) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Product Review Sentiment Checker API](https://sharpapi.com/en/catalog/ai/e-commerce/product-review-sentiment-checker)
+- [Summarize Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/summarize-text)
+- [Keywords/Tags Generator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/keywords-tags-generator)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
 
 ## Credits
 
